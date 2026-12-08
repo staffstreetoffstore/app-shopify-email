@@ -24,7 +24,7 @@
     "node": ">=22.12"
   },
   "dependencies": {
-    "@prisma/adapter-d1": "^6.19.3",
+    "@prisma/adapter-d1": "^7.10.1",
     "@prisma/client": "^6.19.3",
     "@react-router/dev": "7.18.2",
     "@react-router/fs-routes": "7.18.2",
