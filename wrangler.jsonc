@@ -1,0 +1,19 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "email-sms-for-client",
+	"main": "./workers/app.ts",
+	"compatibility_date": "2026-12-04",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "email_sms_database_eu",
+			"database_name": "email-sms-database-eu",
+			"database_id": "d06c8de7-d639-4d62-96d6-88ff27d89f2e"
+		}
+	]
+}
